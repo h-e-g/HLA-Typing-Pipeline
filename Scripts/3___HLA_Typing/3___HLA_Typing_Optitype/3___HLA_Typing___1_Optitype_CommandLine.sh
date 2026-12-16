@@ -31,7 +31,7 @@ if [ ${6} = "BAM" ]; then
         --input ${7} \
         --outdir ${4}/${5} \
         --prefix ${5}
-        --config ${4}/3_HLA_Typing/Optitype_config.ini
+        --config ${4}/Optitype_config.ini
 
 elif [ ${6} = "Single" ]; then
     apptainer run  \
@@ -42,7 +42,7 @@ elif [ ${6} = "Single" ]; then
         --input ${7} \
         --outdir ${4}/${5}\
         --prefix ${5}
-        --config ${4}/3_HLA_Typing/Optitype_config.ini
+        --config ${4}/Optitype_config.ini
 else
 
    apptainer run  \
@@ -54,5 +54,5 @@ else
         --input ${7} ${8} \
         --outdir  ${4}/${5} \
         --prefix ${5} \
-        --config ${4}/3_HLA_Typing/Optitype_config.ini
+        --config ${4}/Optitype_config.ini
 fi
