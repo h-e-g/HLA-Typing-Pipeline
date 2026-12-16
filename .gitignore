@@ -1,0 +1,9 @@
+Data/*
+Ressources/*
+Results*/*
+settings*
+typage_HLA.sh
+
+.Rhistory
+__pycache__/*
+.DS_Store
