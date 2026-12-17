@@ -1,8 +1,9 @@
 Data/*
 Ressources/*
 Results*/*
-settings*
+Settings/*
 typage_HLA.sh
+*.PNG
 
 .Rhistory
 __pycache__/*
