@@ -40,7 +40,6 @@ echo ${chr6}
 
 echo ""
 echo "$(date) --- 4.  Extracting mapped HLA reads from bam file"
-#samtools view -h -b -F 0x4 ${4}/${5}/${5}_sorted.bam ${Coordinates} > ${4}/${5}/${5}.mhc.bam
 samtools view -h -b -F 4 ${4}/${5}/${5}_sorted.bam ${Coordinates} > ${4}/${5}/${5}.mhc.bam
 
 echo ""
