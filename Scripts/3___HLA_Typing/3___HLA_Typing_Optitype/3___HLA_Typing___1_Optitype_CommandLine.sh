@@ -30,7 +30,7 @@ if [ ${6} = "BAM" ]; then
         --verbose \
         --input ${7} \
         --outdir ${4}/${5} \
-        --prefix ${5}
+        --prefix ${5} \
         --config ${4}/Optitype_config.ini
 
 elif [ ${6} = "Single" ]; then
@@ -41,7 +41,7 @@ elif [ ${6} = "Single" ]; then
         --verbose \
         --input ${7} \
         --outdir ${4}/${5}\
-        --prefix ${5}
+        --prefix ${5} \
         --config ${4}/Optitype_config.ini
 else
 
