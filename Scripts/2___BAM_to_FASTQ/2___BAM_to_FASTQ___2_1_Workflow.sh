@@ -109,7 +109,7 @@ jobIDLog0=$(echo ${jobLog0} | cut -f4 -d" ")
 #--- Generate job's script --------------
 ${Dir_Scripts}/2___BAM_to_FASTQ___1_Conversion_GenerateJob.sh ${Info_File} ${SampleID} ${BamFile} ${Out_Dir}/0_Jobs/2_BAM_to_FASTQ/1_Conversion ${Out_Dir}/2_BAM_to_FASTQ ${Data_Dir} ${TMP} ${Dir_Scripts}/2___BAM_to_FASTQ___1_Conversion_CommandLine.sh ${Samtools_Module} ${Java_Tool} ${Picard} ${Reference_Genome_Version} ${Paired_End}
 #--- Run job ----------------------------
-jobConversion=$(sbatch -A geh -p geh,depgg,common --dependency=afterok:${jobIDLog0} ${Out_Dir}/0_Jobs/2_BAM_to_FASTQ/1_Conversion/1_Scripts/BAM_to_FASTQ_Conversion.sh)
+jobConversion=$(sbatch -A geh -p depgg --dependency=afterok:${jobIDLog0} ${Out_Dir}/0_Jobs/2_BAM_to_FASTQ/1_Conversion/1_Scripts/BAM_to_FASTQ_Conversion.sh)
 #--- Retrieve job's ID ------------------
 jobIDConversion=$(echo ${jobConversion} | cut -f4 -d" ")
 
